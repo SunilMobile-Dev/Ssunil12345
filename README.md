@@ -1,106 +1,165 @@
-![Banner](banner.png)
-<h1 align="center">Hi 👋, I'm Sunil</h1>
-<h3 align="center">Flutter App Developer 🚀</h3>
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Sunil%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20App%20Developer%20🚀&descAlignY=58"/>
+</p>
+
+<h1 align="center">Hi 👋, I'm Sunil Kumar</h1>
+<h3 align="center">Flutter App Developer • Mobile Enthusiast • API Integration</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-blue?style=for-the-badge&logo=flutter">
-  <img src="https://img.shields.io/badge/Dart-orange?style=for-the-badge&logo=dart">
+  <img src="https://komarev.com/ghpvc/?username=Ssunil12345&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
 ---
 
-🚀 Flutter App Developer
+# 🚀 About Me
 
-Passionate Flutter developer focused on building scalable, user-friendly mobile applications with clean architecture and modern UI. I enjoy transforming ideas into production-ready apps while continuously learning new technologies and improving my development skills.
+- 💼 Working as an **App Developer**
+- 📱 Flutter & Dart Developer
+- 🌱 Learning Advanced Flutter Architecture
+- 🔥 Passionate about Clean UI & Production Apps
+- 💡 Love REST APIs & Mobile Development
+- 🎯 Goal: Become a Senior Flutter Engineer
 
-💼 About Me
-📱 Working as an App Developer
-💙 Specialized in Flutter & Dart
-🌱 Continuously learning modern mobile development practices
-🔥 Passionate about building high-quality, real-world applications
-🎯 Goal: Become a highly skilled Flutter Engineer and contribute to impactful products
-🛠 Tech Stack
-Mobile Development
-Flutter
-Dart
-Android
-State Management
-Provider
-MVVM Architecture
-Backend & APIs
-REST APIs
-JSON
-HTTP
-Authentication
-Firebase (Basics)
-Local Storage
-Hive
-SharedPreferences
-Tools
-Android Studio
-VS Code
-Git
-GitHub
-Postman
-Figma
-🚀 Featured Projects
-🌾 Farmlyt AI
+---
 
-A smart agriculture application built with Flutter.
+# 💻 Tech Stack
 
-Key Features
+### Mobile
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-34A853?logo=android&logoColor=white)
 
-AI-powered crop recommendations
-Plant disease detection
-Weather forecasting
-Multi-language support
-Farmer community
-Authentication system
-Offline capabilities
-Subscription plans
-REST API integration
-👨‍💼 Employee Management App
+### Backend & APIs
+![REST API](https://img.shields.io/badge/REST-00599C)
+![JSON](https://img.shields.io/badge/JSON-000000?logo=json)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase)
 
-A complete employee management solution featuring:
+### State Management
 
-Secure authentication
-Task management
-Dashboard analytics
-Profile management
-API integration
-📋 API Form Application
+- Provider
+- MVVM
 
-A Flutter application demonstrating:
+### Local Storage
 
-Form validation
-REST API integration
-Dynamic data handling
-Clean UI implementation
-💡 Skills
-Flutter Development
-Dart Programming
-REST API Integration
-Responsive UI Development
-Mobile App Architecture
-State Management
-Firebase Integration
-Authentication
-Debugging & Performance Optimization
-Git Version Control
-📈 Current Focus
-Building production-ready Flutter applications
-Writing clean and maintainable code
-Improving app performance
-Learning advanced Flutter architecture
-Enhancing UI/UX development
-Exploring AI integration in mobile apps
-📊 GitHub Stats
+- Hive
+- SharedPreferences
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Ssunil12345&show_icons=true&theme=tokyonight" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ssunil12345&layout=compact&theme=tokyonight" height="170"/> </p>
+### Tools
 
-<p align="center"> <img src="https://streak-stats.demolab.com?user=Ssunil12345&theme=tokyonight"/> </p>
+- Android Studio
+- VS Code
+- Git
+- GitHub
+- Postman
+- Figma
 
-🌐 Connect With Me
-GitHub: https://github.com/Ssunil12345
+---
 
-"Great apps are built one commit at a time." 🚀
+# 🚀 Featured Projects
+
+## 🌾 Farmlyt AI
+
+- AI Crop Recommendation
+- Plant Disease Detection
+- Weather Forecast
+- Multi-language Support
+- Authentication
+- Offline Features
+- REST API Integration
+
+---
+
+## 👨‍💼 Employee Management App
+
+- Dashboard
+- Authentication
+- Task Management
+- Profile
+- API Integration
+
+---
+
+## 📋 API Form App
+
+- Form Validation
+- API Integration
+- Clean UI
+- Dynamic Forms
+
+---
+
+# 📈 Current Focus
+
+- Production Ready Flutter Apps
+- Clean Architecture
+- Performance Optimization
+- UI/UX
+- AI Integration
+- Scalable Applications
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ssunil12345&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ssunil12345&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ssunil12345&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ssunil12345&theme=tokyonight&column=7&margin-w=10&margin-h=10"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ssunil12345&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🌐 Connect
+
+<p align="center">
+
+<a href="https://github.com/Ssunil12345">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+---
+
+<h3 align="center">
+
+⭐ "Great apps are built one commit at a time."
+
+</h3>
