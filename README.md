@@ -33,13 +33,13 @@
     <td width="60%">
       <h3>🚀 Professional App Developer</h3>
       <ul>
-        <li>💼 <b>4+ Years</b> of Mobile Development Experience</li>
+        <li>💼 <b>1+ Years</b> of Mobile Development Experience</li>
         <li>📱 <b>Flutter & Dart</b> Specialist</li>
-        <li>🔥 <b>50+</b> Production Apps Built</li>
+        <li>🔥 <b>10+</b> Production Apps Built</li>
         <li>🎨 <b>Clean Architecture</b> & <b>UI/UX</b> Expert</li>
         <li>⚡ <b>REST APIs</b> & Backend Integration Pro</li>
         <li>🏆 <b>Google Play Store</b> Published Developer</li>
-        <li>🌍 Working with <b>100,000+</b> Active Users</li>
+        <li>🌍 Working with <b>100,00+</b> Active Users</li>
       </ul>
     </td>
     <td width="40%">
