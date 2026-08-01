@@ -1,6 +1,6 @@
 <!-- Premium Animated Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=300&section=header&text=Sunil%Kumar20&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20App%20Developer%20%E2%9A%A1&descAlignY=58&descSize=24"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=300&section=header&text=SunilKumar%20&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20App%20Developer%20%E2%9A%A1&descAlignY=58&descSize=24"/>
 </p>
 
 <!-- Premium Glow Effect Header -->
