@@ -1,11 +1,11 @@
 <!-- Premium Animated Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=300&section=header&text=SunilKumar%20&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20App%20Developer%20%E2%9A%A1&descAlignY=58&descSize=24"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=300&section=header&text=Sunil%20&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20App%20Developer%20%E2%9A%A1&descAlignY=58&descSize=24"/>
 </p>
 
 <!-- Premium Glow Effect Header -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=500&color=00FFAA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sunil+Kumar;Flutter+App+Developer;Mobile+App+Architect;UI%2FUX+Enthusiast" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=500&color=00FFAA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sunil;Flutter+App+Developer;Mobile+App+Architect;UI%2FUX+Enthusiast" alt="Typing SVG"/>
 </h1>
 
 <!-- Premium Stats Badge -->
