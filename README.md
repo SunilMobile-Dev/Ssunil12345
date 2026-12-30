@@ -11,17 +11,10 @@
   <a href="https://bsky.app/profile/sunil-dev.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
 </p>
 
-<div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SunilMobile-Dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=0EA5A4&icon_color=0EA5E9&text_color=808B96" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SunilMobile-Dev&layout=compact&hide_border=true&bg_color=00000000&title_color=0EA5A4&text_color=808B96" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=SunilMobile-Dev&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&stroke=808B96&currStreakNum=808B96&sideNums=808B96&currStreakLabel=0EA5A4&sideLabels=808B96&dates=808B96" alt="GitHub streak" />
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake.svg" alt="Snake animation eating my contribution graph" />
-  </picture>
-</div>
+<p>
+  <a href="https://github.com/SunilMobile-Dev?tab=followers"><img src="https://img.shields.io/github/followers/SunilMobile-Dev?style=flat-square&label=Followers&color=0E7490" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SunilMobile-Dev&style=flat-square&color=0E7490&label=Profile+views" alt="Profile views" />
+</p>
 
 </div>
 
@@ -109,10 +102,15 @@
 ## GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Ssunil12345&show_icons=true&hide_border=true&bg_color=00000000&title_color=0EA5A4&icon_color=0EA5E9&text_color=808B96" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ssunil12345&layout=compact&hide_border=true&bg_color=00000000&title_color=0EA5A4&text_color=808B96" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SunilMobile-Dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=0EA5A4&icon_color=0EA5E9&text_color=808B96" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SunilMobile-Dev&layout=compact&hide_border=true&bg_color=00000000&title_color=0EA5A4&text_color=808B96" alt="Top languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=Ssunil12345&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&stroke=808B96&currStreakNum=808B96&sideNums=808B96&currStreakLabel=0EA5A4&sideLabels=808B96&dates=808B96" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=SunilMobile-Dev&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&stroke=808B96&currStreakNum=808B96&sideNums=808B96&currStreakLabel=0EA5A4&sideLabels=808B96&dates=808B96" alt="GitHub streak" />
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake.svg" alt="Snake animation eating my contribution graph" />
+  </picture>
 </div>
 
 ## Open to Opportunities
