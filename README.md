@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C5C,100:0EA5E9&height=190&section=header&text=Sunil%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=36" alt="Sunil Kumar" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C5C,100:0EA5E9&height=200&section=header&text=Sunil%20Kumar&fontSize=50&fontColor=FFFFFF&fontAlignY=36&animation=twinkling" alt="Sunil Kumar" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0EA5A4&center=true&vCenter=true&width=600&lines=Flutter+App+Developer;Mobile+App+Architect;Clean+Architecture+and+UI%2FUX" alt="Flutter App Developer, Mobile App Architect, Clean Architecture and UI/UX" />
 
@@ -11,10 +11,17 @@
   <a href="https://bsky.app/profile/sunil-dev.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
 </p>
 
-<p>
-  <a href="https://github.com/Ssunil12345?tab=followers"><img src="https://img.shields.io/github/followers/Ssunil12345?style=flat-square&label=Followers&color=0E7490" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Ssunil12345&style=flat-square&color=0E7490&label=Profile+views" alt="Profile views" />
-</p>
+<div align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SunilMobile-Dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=0EA5A4&icon_color=0EA5E9&text_color=808B96" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SunilMobile-Dev&layout=compact&hide_border=true&bg_color=00000000&title_color=0EA5A4&text_color=808B96" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=SunilMobile-Dev&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&stroke=808B96&currStreakNum=808B96&sideNums=808B96&currStreakLabel=0EA5A4&sideLabels=808B96&dates=808B96" alt="GitHub streak" />
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/SunilMobile-Dev/SunilMobile-Dev/output/snake.svg" alt="Snake animation eating my contribution graph" />
+  </picture>
+</div>
 
 </div>
 
